@@ -1,0 +1,48 @@
+export const CARGO_RESOURCES = [
+  { id: 'cloves', name: 'Cloves', shortLabel: 'Cl', color: '#8f5d3c', accent: '#f6d1a2' },
+  { id: 'pepper', name: 'Pepper', shortLabel: 'Pe', color: '#2c2f35', accent: '#dadce2' },
+  { id: 'salt', name: 'Salt', shortLabel: 'Sa', color: '#dfe8ee', accent: '#587387' },
+  { id: 'gold', name: 'Gold', shortLabel: 'Go', color: '#d8a129', accent: '#fff0a9' },
+  { id: 'silver', name: 'Silver', shortLabel: 'Si', color: '#b7c2cf', accent: '#f8fbff' },
+  { id: 'cinnamon', name: 'Cinnamon', shortLabel: 'Ci', color: '#a65e37', accent: '#ffd1aa' },
+  { id: 'nutmeg', name: 'Nutmeg', shortLabel: 'Nu', color: '#74553f', accent: '#eac9a8' },
+  { id: 'mace', name: 'Mace', shortLabel: 'Ma', color: '#d68b3a', accent: '#fff0be' },
+  { id: 'ginger', name: 'Ginger', shortLabel: 'Gi', color: '#c88a52', accent: '#fff0c9' },
+  { id: 'sugar', name: 'Sugar', shortLabel: 'Su', color: '#f7f0df', accent: '#7f6c50' },
+  { id: 'rice', name: 'Rice', shortLabel: 'Ri', color: '#efe8cb', accent: '#947d4e' },
+  { id: 'silk', name: 'Silk', shortLabel: 'Sk', color: '#7b4064', accent: '#ffd3e8' },
+  { id: 'cacao', name: 'Cacao', shortLabel: 'Ca', color: '#5f3b2d', accent: '#d8ae89' },
+  { id: 'tobacco', name: 'Tobacco', shortLabel: 'To', color: '#7a542f', accent: '#d9b17f' },
+  { id: 'vanilla', name: 'Vanilla', shortLabel: 'Va', color: '#f4e4b6', accent: '#8b6a36' },
+  { id: 'indigo', name: 'Indigo', shortLabel: 'In', color: '#27458e', accent: '#b8d3ff' },
+  { id: 'cochineal', name: 'Cochineal', shortLabel: 'Co', color: '#b82c40', accent: '#ffd0da' },
+  { id: 'porcelain', name: 'Porcelain', shortLabel: 'Po', color: '#e8f0f4', accent: '#67889e' },
+  { id: 'sandalwood', name: 'Sandalwood', shortLabel: 'Sd', color: '#b56b3d', accent: '#ffd6ae' },
+  { id: 'tea', name: 'Tea', shortLabel: 'Te', color: '#4f7a3a', accent: '#e8f5c9' },
+] as const
+
+export const PORT_RESOURCE_IDS = [
+  'cloves',
+  'pepper',
+  'salt',
+  'gold',
+  'silver',
+  'cinnamon',
+  'nutmeg',
+  'mace',
+  'ginger',
+  'sugar',
+  'rice',
+  'silk',
+] as const
+
+export const PIRATE_ONLY_RESOURCE_IDS = [
+  'cacao',
+  'tobacco',
+  'vanilla',
+  'indigo',
+  'cochineal',
+  'porcelain',
+  'sandalwood',
+  'tea',
+] as const
